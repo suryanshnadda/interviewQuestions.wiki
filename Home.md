@@ -1,3 +1,3 @@
 DataStructures
 
-1)[DS complete overview](https://www.careerride.com/page/data-structure-questions-for-computer-science-students-687.aspx)
+1)Data Structure questions for Computer Science students.](https://www.careerride.com/page/data-structure-questions-for-computer-science-students-687.aspx)
