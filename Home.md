@@ -1,5 +1,5 @@
 DataStructures
 
-1)Data Structure questions for Computer Science students.](https://www.careerride.com/page/data-structure-questions-for-computer-science-students-687.aspx)
+[Data Structure questions for Computer Science students.](https://www.careerride.com/page/data-structure-questions-for-computer-science-students-687.aspx)
 
 [ 56 ds interview questions](https://www.javatpoint.com/data-structure-interview-questions)
