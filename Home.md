@@ -1,4 +1,4 @@
-* 1. DataStructures
+DataStructures
 
 * [Data Structure questions for Computer Science students.](https://www.careerride.com/page/data-structure-questions-for-computer-science-students-687.aspx)
 
