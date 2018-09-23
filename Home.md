@@ -5,6 +5,7 @@ data structures
 *   [Ds _ quiz _most common](http://bankchance.blogspot.com/2014/09/data-structure-for-amcat.html)
 *   [cheatsheet](https://gist.github.com/TSiege/cbb0507082bb18ff7e4b)   
 *   [commonly-asked-data-structure-interview-questions-set-1](https://www.geeksforgeeks.org/commonly-asked-data-structure-interview-questions-set-1/)
+*  [data-structures-and-algorithms-interview-questions](https://www.educba.com/data-structures-and-algorithms-interview-questions/)
 
 SQL
 
