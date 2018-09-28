@@ -10,3 +10,5 @@ data structures
 SQL
 
 * [sql-server-general-questions](http://www.indiabix.com/technical/sql-server-general-questions/)
+* [10 Frequently asked SQL Query Interview Questions](http://www.java67.com/2013/04/10-frequently-asked-sql-query-interview-questions-answers-database.html)
+*[SQL Queries for Interview](http://artoftesting.com/interviewSection/sql-queries-for-interview.html)
