@@ -21,5 +21,13 @@ Coding problem being asked
 
 mettel
 
-[Number of occurrences of 2 as a digit in numbers from 0 to n](https://www.geeksforgeeks.org/number-of-occurrences-of-2-as-a-digit-in-numbers-from-0-to-n/)   
+1) [Number of occurrences of 2 as a digit in numbers from 0 to n](https://www.geeksforgeeks.org/number-of-occurrences-of-2-as-a-digit-in-numbers-from-0-to-n/)   
 solution  https://gist.github.com/suryanshnadda/d58c4564edf60ade501ca69c4a413d2a
+
+2) The coding questions were:
+
+Replace all zeroes in an integer with 1 and print it.
+Input = 12006.
+Output= 12116
+
+solution - https://gist.github.com/suryanshnadda/4e9440a4fc40aa310924d013bd2ecb6c
