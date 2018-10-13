@@ -35,3 +35,6 @@ solution - https://gist.github.com/suryanshnadda/4e9440a4fc40aa310924d013bd2ecb6
 3)itertate the integer
  Print all the digits of a given integer on a new line.
 solution   https://gist.github.com/suryanshnadda/6ada6bab5bf9335cd380cf23edb1ee37
+
+4)flipkart_ https://www.geeksforgeeks.org/number-subarrays-m-odd-numbers/
+  solution   https://gist.github.com/suryanshnadda/7e68697d3f8093d23d766d1377b8d5ae
