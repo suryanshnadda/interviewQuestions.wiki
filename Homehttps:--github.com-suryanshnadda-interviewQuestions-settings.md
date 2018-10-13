@@ -21,4 +21,5 @@ Coding problem being asked
 
 mettel
 
-[Number of occurrences of 2 as a digit in numbers from 0 to n](https://www.geeksforgeeks.org/number-of-occurrences-of-2-as-a-digit-in-numbers-from-0-to-n/)
+[Number of occurrences of 2 as a digit in numbers from 0 to n](https://www.geeksforgeeks.org/number-of-occurrences-of-2-as-a-digit-in-numbers-from-0-to-n/)   
+solution  https://gist.github.com/suryanshnadda/d58c4564edf60ade501ca69c4a413d2a
