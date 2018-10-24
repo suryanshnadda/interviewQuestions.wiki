@@ -15,7 +15,7 @@ SQL
 
 * [SQL Queries for Interview](http://artoftesting.com/interviewSection/sql-queries-for-interview.html)
 
-
+[25 Most Important Computer Science Interview Questions](https://www.educba.com/computer-science-interview-questions/)
 
 Coding problem being asked 
 
